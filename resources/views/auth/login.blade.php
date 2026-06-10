@@ -57,12 +57,6 @@
                     <i class="bi bi-box-arrow-in-right me-2"></i>Sign In
                 </button>
             </form>
- 
-            <div class="mt-4 p-3 rounded-2" style="background:rgba(0,194,255,0.05);border:1px solid rgba(0,194,255,0.1);font-size:0.78rem;color:var(--text-muted);text-align:center">
-                <strong style="color:var(--electric)">Demo credentials:</strong><br>
-                Admin: admin@swiftship.com / password<br>
-                Customer: customer@example.com / password
-            </div>
         </div>
     </div>
 </div>
